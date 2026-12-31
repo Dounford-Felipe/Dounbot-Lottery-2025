@@ -14,12 +14,23 @@
         </div>
     </div>
     <div id="container">
-        <div id="ballContainer">
+        <div id="ballContainer0" class="ballContainer">
             
         </div>
-        <div id="drawnBalls">
-    
+        <div id="ballContainer1" style="display: none;" class="ballContainer">
+            
         </div>
+		<div id="lotterySelector">
+			<div class="button-20" onclick="changeLottery(0)">Regular</div>
+			<div class="button-20" onclick="changeLottery(1)">Premium</div>
+		</div>
+        <div id="drawnBalls0" class="drawnBalls">
+        </div>
+        <div id="drawnBalls1" class="drawnBalls" style="display: none;">
+        </div>
+    </div>
+    <div style="position: fixed; left: 50%; top: 80%">
+        <button type="button" class="button-20" id="drawBtn" onclick="drawNumber()">DRAW</button>
     </div>
     <script src="index.js"></script>
 </body>
