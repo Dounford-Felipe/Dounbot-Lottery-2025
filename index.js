@@ -147,10 +147,10 @@ function loop() {
 
 
 async function init() {
-	//const response = await fetch("https://flat.dounford.qd.je/numbers");
+	const response = await fetch("https://flat.dounford.qd.je/numbers");
 	/** @type {[number[], number[]]} */
-	//const values = await response.json()
-	const values = [[], []]
+	const values = await response.json()
+	//const values = [[], []]
 	values[0].forEach(ball => {
 		moveToDrawn(ball, 0);
 	})
@@ -184,7 +184,7 @@ async function drawNumber() {
 
 	drawBall(draw);
 
-	const response = await fetch("https://flat.dounford.qd.je/numbers", {
+	const response = await fetch("https://flat.dounford.qd.je/number", {
 		method: "POST",
 		headers: {
 			"Content-Type": "application/json",
